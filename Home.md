@@ -7,7 +7,7 @@
 [SW4STM32 Eclipse IDE](http://www.openstm32.org/HomePage).
 
 ## How does it works:
-This project perform as serial bridge between two U(S)ART peripherals embedded into STM32F732.
+This project perform as serial bridge between two U(S)ART peripherals embedded into STM32F723.
 The incoming byte received by one serial uart is transmitted to the other one.
 
 The code use STLinkV2-1 VCP USART6 which use PC6 for TX line and PC7 for RX line. USART6 is configured as first Serial port with following settings 8, N, 1, 115200. 
