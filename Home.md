@@ -26,7 +26,7 @@ You should install STLink drivers [here](http://www.st.com/content/st_com/en/pro
 Then you need a USB to serial adaptater (FTDI like) and connect it to PMOD connector (P2) on pin PMOD#2 pin 2 and PMOD#3 pin 3.
 Open your prefered terminal (Putty, Teraterm...) and configure a first session for STLINKV2-1 VCP (8, 1, N, 115200) and do the same for a second session corresponding to your USB to serial adaptater.
 
-Reset the board (black button). Any text wrtitten into first terminal should be transmitted to a second terminal windows.
+Reset the board (black button). Any text written into first terminal should be echo back to a second terminal windows.
 And vice-versa.
 
 
