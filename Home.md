@@ -17,7 +17,7 @@ The project is writen with STM32Cube_FW_F7_V1.8.0 library. All needed files are 
 Both serial communication for USART6 and UART7 use interrupt method for receive incoming byte. When any byte is received, an interrupt handler will handle the ASCII character and store it into a buffer. And transmit it to another U(S)ART.
 For transmit, both peripherals use DMA methods one byte at a time.
 If no character are received, the STM32F723IE Cortex-M7 is goes into sleep mode and wait.
-The system clock use the 25MHz external crystal.
+The system clock use the 25MHz external crystal. And PLL will produce 200MHz for HCLK.
 
 ## How to use it:
 You need to plug the board to your computer with 
