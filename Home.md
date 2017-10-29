@@ -4,7 +4,7 @@
 [32F723EDiscovery Board](http://www.st.com/en/evaluation-tools/32f723ediscovery.html) 
 
 ## Software:
-SW4STM32 Eclipse IDE.
+[SW4STM32 Eclipse IDE](http://www.openstm32.org/HomePage).
 
 ## How does it works:
 This project perform as serial bridge between two U(S)ART peripherals embedded into STM32F732.
@@ -22,7 +22,7 @@ The system clock use the 25MHz external crystal.
 ## How to use it:
 You need to plug the board to your computer with 
 A micro usb cable on STLink2-1 (CN1) 
-You should install STLink drivers (depending your operating system), and the board is normally recognized as VCP. 
+You should install STLink drivers [here](http://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-utilities/stsw-link009.html) (depending your operating system), and the board is normally recognized as VCP. 
 Then you need a USB to serial adaptater (FTDI like) and connect it to PMOD connector (P2) on pin PMOD#2 pin 2 and PMOD#3 pin 3.
 Open your prefered terminal (Putty, Teraterm...) and configure a first session for STLINKV2-1 VCP (8, 1, N, 115200) and do the same for a second session corresponding to your USB to serial adaptater.
 
